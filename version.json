@@ -1,6 +1,6 @@
 {
-  "latest_version": "2.2.5",
-  "download_url": "https://github.com/InnovativeTech41149198-IT/LogisticsRelease/releases/download/v2.2.5/Logistics_ERP_Setup_v2.2.5.exe",
-  "release_date": "2026-10-03",
-  "changelog": "• Master Name Cascade Updates across Ledger, LedgerSGS, Shipments, Payments, Receipts, and Charges.\n• License & Insurance Lifecycle Voucher integration.\n• Expiring Documents card direct link to Expiry Reminders.\n• Storage / NAS root configuration accessible from Dashboards."
+  "latest_version": "2.2.6",
+  "download_url": "https://github.com/InnovativeTech41149198-IT/LogisticsRelease/releases/download/v2.2.6/Logistics_ERP_Setup_v2.2.6.exe",
+  "release_date": "2026-10-14",
+  "changelog": "• Collector Dual ID Scans (Front & Back) on Payment Voucher with progressive attachment & enlarged side-by-side printout.\n• Infinite Scroll Pagination & Virtualization on Dashboard Shipments table (zero lag on 50+ to 1000+ records).\n• Silent Multi-User Real-Time Sync via SqlDependency on Dashboard & Documents Dashboard.\n• Shipping Line Master: Added Full Name alongside Code & auto-wrapping tracking preview link.\n• Unified License & Insurance Management with clean theme styling and shield icon."
 }
